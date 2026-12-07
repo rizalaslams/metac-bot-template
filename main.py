@@ -84,17 +84,17 @@ class FallTemplateBot2026(ForecastBot):
     ```python
     my_bot = MyBot(
         ...
-        llms={  # choose your model names or GeneralLlm llms here, otherwise defaults will be chosen for you
-            "default": GeneralLlm(
-                model="openrouter/openai/gpt-4o", # "anthropic/claude-sonnet-4-20250514", etc (see docs for litellm)
-                temperature=0.3,
-                timeout=40,
-                allowed_tries=2,
-            ),
-            "summarizer": "openai/gpt-4o-mini",
-            "researcher": "asknews/news-summaries",
-            "parser": "openai/gpt-4o-mini",
-        },
+        # llms={
+        #     "default": GeneralLlm(
+        #         model="openrouter/openai/gpt-4o",
+        #         temperature=0.3,
+        #         timeout=40,
+        #         allowed_tries=2,
+        #     ),
+        #     "summarizer": "openai/gpt-4o-mini",
+        #     "researcher": "openai/glm-5.3-flash",
+        #     "parser": "openai/gpt-4o-mini",
+        # },
     )
     ```
 
